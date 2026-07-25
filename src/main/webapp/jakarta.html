@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Обзор Java Enterprise технологий</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; color: #333; }
+        h1, h2 { color: #006699; }
+        .tech-group { background: #f9f9f9; border-left: 4px solid #006699; padding: 15px; margin-bottom: 15px; }
+        code { background: #eef; padding: 2px 5px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<h1>Обзор Java Enterprise (Jakarta EE / Spring)</h1>
+<p><b>Java Enterprise</b> — это экосистема стандартов, фреймворков и библиотек для разработки масштабируемых, отказоустойчивых и безопасных серверных приложений уровня крупного бизнеса.</p>
+
+<h2>1. Базовый веб-уровень и коммуникации</h2>
+<div class="tech-group">
+    <p><code>Servlets & JSP / JSF</code> — фундамент серверной веб-разработки на Java. Обрабатывают HTTP-запросы и генерируют ответы (или динамические страницы).</p>
+    <p><code>RESTful Web Services (JAX-RS / Spring MVC)</code> — технологии для создания современных REST API, с помощью которых общаются микросервисы и фронтенд.</p>
+</div>
+
+<h2>2. Работа с данными (Persistence)</h2>
+<div class="tech-group">
+    <p><code>JDBC</code> — низкоуровневый стандартный API для подключения к реляционным БД и выполнения SQL-запросов.</p>
+    <p><code>JPA / Hibernate</code> — спецификация и стандарт де-факто для <b>ORM (Object-Relational Mapping)</b>, позволяющая работать с таблицами БД как с обычными Java-объектами.</p>
+</div>
+
+<h2>3. Бизнес-логика и контейнеры</h2>
+<div class="tech-group">
+    <p><code>EJB (Enterprise JavaBeans)</code> — классическая компонентная модель для инкапсуляции бизнес-логики, транзакций и безопасности на сервере.</p>
+    <p><code>CDI (Contexts and Dependency Injection)</code> — современный механизм внедрения зависимостей и управления жизненным циклом компонентов.</p>
+</div>
+
+<h2>4. Главный стандарт и экосистема</h2>
+<div class="tech-group">
+    <p><code>Jakarta EE (ранее Java EE)</code> — официальный набор спецификаций от Eclipse Foundation, поддерживаемый серверами приложений (WildFly, Payara).</p>
+    <p><code>Spring Framework / Spring Boot</code> — независимый, гибкий и самый популярный в мире фреймворк, фактически вытеснивший классический Java EE благодаря легковесной модели и автоконфигурации.</p>
+</div>
+
+</body>
+</html>
