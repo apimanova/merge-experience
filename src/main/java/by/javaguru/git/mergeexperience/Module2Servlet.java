@@ -24,6 +24,10 @@ public class Module2Servlet extends HttpServlet {
         out.println("<html><body>");
         out.println("<h1>" + message + "</h1>");
 
+        out.println("<a href=\"module1\"><-Предыдущий модуль</a>");
+        out.println("<span style=\"margin-left: 240px;\">");
+        out.println("<a href=\"module3\">Следующий модуль-></a>");
+
         out.println("</body></html>");
     }
 

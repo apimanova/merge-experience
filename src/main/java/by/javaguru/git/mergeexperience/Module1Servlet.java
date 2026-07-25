@@ -16,7 +16,7 @@ public class Module1Servlet extends HttpServlet {
     public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException {
         response.setContentType("text/html");
 
-        // Hello!!
+        // Hello
         PrintWriter out = response.getWriter();
         out.println("<html><body>");
         out.println("<h1>" + message + "</h1>");
@@ -31,6 +31,9 @@ public class Module1Servlet extends HttpServlet {
                     + "</td></tr>");
 
         out.println("</table>");
+
+        out.println("<span style=\"margin-left: 400px;\">");
+        out.println("<a href=\"module2\">Следующий модуль-></a>");
 
         out.println("</body></html>");
     }
